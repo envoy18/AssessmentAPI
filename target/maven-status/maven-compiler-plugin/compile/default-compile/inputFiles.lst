@@ -1,0 +1,13 @@
+/Users/jasonampalayohan/Documents/Projects/JavaApi/src/main/java/com/assessment/javaapi/JavaApiApplication.java
+/Users/jasonampalayohan/Documents/Projects/JavaApi/src/main/java/com/assessment/javaapi/controller/AddressController.java
+/Users/jasonampalayohan/Documents/Projects/JavaApi/src/main/java/com/assessment/javaapi/controller/UserController.java
+/Users/jasonampalayohan/Documents/Projects/JavaApi/src/main/java/com/assessment/javaapi/dto/CreateAddressRequest.java
+/Users/jasonampalayohan/Documents/Projects/JavaApi/src/main/java/com/assessment/javaapi/dto/CreateUserRequest.java
+/Users/jasonampalayohan/Documents/Projects/JavaApi/src/main/java/com/assessment/javaapi/dto/UpdateAddressRequest.java
+/Users/jasonampalayohan/Documents/Projects/JavaApi/src/main/java/com/assessment/javaapi/dto/UpdateUserRequest.java
+/Users/jasonampalayohan/Documents/Projects/JavaApi/src/main/java/com/assessment/javaapi/exception/ApiExceptionHandler.java
+/Users/jasonampalayohan/Documents/Projects/JavaApi/src/main/java/com/assessment/javaapi/exception/ResourceNotFoundException.java
+/Users/jasonampalayohan/Documents/Projects/JavaApi/src/main/java/com/assessment/javaapi/model/Address.java
+/Users/jasonampalayohan/Documents/Projects/JavaApi/src/main/java/com/assessment/javaapi/model/User.java
+/Users/jasonampalayohan/Documents/Projects/JavaApi/src/main/java/com/assessment/javaapi/service/AddressService.java
+/Users/jasonampalayohan/Documents/Projects/JavaApi/src/main/java/com/assessment/javaapi/service/UserService.java
